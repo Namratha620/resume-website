@@ -1,0 +1,41 @@
+/* COMMON STYLES FOR ALL PAGES */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; font-family: Arial, sans-serif; color: #333; background: #f5f1e8; line-height: 1.6; }
+header { background: #315875; color: white; text-align: center; padding: 28px 15px; }
+header h1 { color: white; margin: 0 0 8px; }
+header p { color: white; margin: 0; }
+nav { background: #192f46; padding: 15px 10px; text-align: center; }
+nav a { display: inline-block; color: white; text-decoration: none; font-weight: bold; margin: 5px 12px; padding: 7px 4px; }
+nav a:hover, nav a:focus { color: #ffd700; }
+.container { width: 90%; max-width: 900px; margin: 30px auto; padding: 25px; background: white; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,.12); }
+.hero { text-align: center; padding: 35px 20px; }
+.hero h1, .container h1, .container h2, .container h3 { color: #263b50; }
+.hero p { max-width: 650px; margin: 15px auto 22px; }
+.card { background: #f7f9fb; padding: 20px; margin-bottom: 20px; border-left: 4px solid #315875; border-radius: 6px; }
+.card:last-child { margin-bottom: 0; }
+h2 { border-bottom: 1px solid #c8d0d8; padding-bottom: 8px; }
+.btn, button { display: inline-block; background: #192f46; color: white; border: none; border-radius: 6px; padding: 11px 18px; text-decoration: none; cursor: pointer; font-size: 15px; }
+.btn:hover, button:hover { background: #315875; }
+ul { padding-left: 25px; }
+li { margin-bottom: 7px; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th, td { border: 1px solid #cbd2d9; padding: 12px; text-align: left; vertical-align: top; }
+th { background: #315875; color: white; }
+#contactForm table { width: 100%; border-collapse: collapse; }
+#contactForm td { border: none; padding: 7px 8px; }
+#contactForm label { display: block; font-weight: bold; color: #263b50; margin-bottom: 4px; }
+#contactForm input, #contactForm textarea { display: block; width: 100%; padding: 11px; border: 1px solid #b9c3cc; border-radius: 6px; font: inherit; background: white; }
+#contactForm input:focus, #contactForm textarea:focus { outline: 2px solid #8eb4d0; border-color: #315875; }
+#contactForm textarea { min-height: 120px; resize: vertical; }
+#contactForm button { width: auto; min-width: 150px; margin-top: 8px; }
+#success { color: #18733a; font-weight: bold; margin-top: 15px; }
+footer { background: #192f46; color: white; text-align: center; padding: 18px; margin-top: 30px; }
+footer p { margin: 0; }
+@media (max-width: 600px) {
+  header { padding: 20px 12px; }
+  nav a { margin: 4px 6px; font-size: 14px; }
+  .container { width: 94%; padding: 16px; margin: 18px auto; }
+  table { font-size: 13px; }
+  th, td { padding: 8px; }
+  #contactForm td { padding: 6px 0; }
+}

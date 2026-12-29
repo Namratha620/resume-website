@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <p>Get in touch with me</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills &amp; Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main class="container">
+        <h2>Contact Me</h2>
+        <p class="subtitle">Feel free to contact me using the form below.</p>
+        <form id="contactForm">
+            <table>
+                <tr><td><label for="name">Full Name</label></td></tr>
+                <tr><td><input type="text" id="name" placeholder="Enter your name" required></td></tr>
+                <tr><td><label for="email">Email Address</label></td></tr>
+                <tr><td><input type="email" id="email" placeholder="Enter your email" required></td></tr>
+                <tr><td><label for="phone">Phone Number</label></td></tr>
+                <tr><td><input type="tel" id="phone" placeholder="Enter your phone number" required></td></tr>
+                <tr><td><label for="messageText">Message</label></td></tr>
+                <tr><td><textarea id="messageText" placeholder="Write your message" required></textarea></td></tr>
+                <tr><td><button type="submit">Send Message</button></td></tr>
+            </table>
+            <p id="success" aria-live="polite"></p>
+        </form>
+    </main>
+    <footer><p>My Personal Resume Website</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
